@@ -22,3 +22,7 @@ claude
 - **Sibling:** **orthophanes** — the morphological twin; rightness-appears to kallophanes's beauty-appears. Most strong cases show both at once.
 - **Anchor:** **doxakallos** — the beauty-in-GoD as ontological quality; when the source is divine, a kallophanes is doxakallos taking visible form.
 - **Kindred-distinct:** **tajalliance** and **epiphaneia** — divine-register-locked appearings; kallophanes fills the register-neutral slot they leave open.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
